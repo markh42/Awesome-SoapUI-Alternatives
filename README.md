@@ -73,6 +73,12 @@ Bruno is an **open-source API client** that stores requests in a Git-friendly fo
 **Description:**  
 Katalon Studio extends beyond API testing to cover **UI, mobile, and automation testing**, making it a broader alternative to SoapUI.  
 
+### 7. [SOAPEasy](https://github.com/themxcode/soapeasy)  
+**Keywords:** SOAP client, WSDL, XSD validation, desktop, open-source, SoapUI alternative.  
+
+**Description:**  
+SOAPEasy is a **fast, lightweight desktop SOAP client** for macOS, Windows and Linux, focused on SOAP/WSDL rather than REST. Compared to SoapUI, it's a **native single binary** that opens instantly (no bundled browser, no Electron), with a **real code editor** (tokenized XML/JSON highlighting, folding, XSD validation, autocomplete), **test suites with live charts and PDF reports**, and JavaScript pre/post scripting. Free and **open-source under Apache-2.0**.  
+
 
 
 ## 🌟 Highlight: Apidog  
